@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home_24"
+        android:title="Personajes" />
+    <item
+        android:id="@+id/nav_request_comic"
+        android:icon="@drawable/ic_comic_24"
+        android:title="Solicitar" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings_24"
+        android:title="Ajustes" />
+</menu>
